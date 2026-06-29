@@ -1,0 +1,154 @@
+<?xml version="1.0" encoding="utf-8"?>
+<extension version="4.0"
+           type="plugin"
+           group="jupwa"
+           method="upgrade">
+	<name>plg_jupwa_seblod</name>
+	<creationDate>22.06.2026</creationDate>
+	<copyright>(C) 2023-2026 Denys Nosov, Joomla! Ukraine</copyright>
+	<license>GNU/GPL Version 2 or later and Creative Commons Attribution-Noncommercial-No Derivative Works 3.0 License</license>
+    <author>Denys Nosov, Joomla! Ukraine</author>
+    <authorEmail>denys@joomla-ua.org</authorEmail>
+    <authorUrl>https://joomla-ua.org</authorUrl>
+    <version>2.6.8</version>
+	<description>PLG_JUPWA_SEBLOD_XML_DESCRIPTION</description>
+
+	<files>
+		<filename plugin="seblod">seblod.php</filename>
+		<filename>SeblodAPI.php</filename>
+	</files>
+
+	<languages>
+        <language tag="en-GB">language/en-GB/en-GB.plg_jupwa_seblod.ini</language>
+        <language tag="en-GB">language/en-GB/en-GB.plg_jupwa_seblod.sys.ini</language>
+		<language tag="uk-UA">language/uk-UA/uk-UA.plg_jupwa_seblod.ini</language>
+        <language tag="uk-UA">language/uk-UA/uk-UA.plg_jupwa_seblod.sys.ini</language>
+    </languages>
+
+	 <config>
+        <fields name="params">
+
+            <fieldset name="Basic">
+
+	            <fieldset name="FIELDS">
+
+		            <field name="seblod_title"
+		                   size="50"
+		                   type="text"
+		                   label="PLG_JUPWA_SEBLOD_TITLE"
+		            />
+
+	                <field name="seblod_intro"
+	                       size="50"
+	                       type="text"
+	                       label="PLG_JUPWA_SEBLOD_INTRO" />
+
+		            <field name="seblod_images"
+		                   size="50"
+		                   type="text"
+		                   label="PLG_JUPWA_SEBLOD_IMAGES" />
+
+	                <field name="seblod_gallery"
+	                       size="50"
+	                       type="text"
+	                       label="PLG_JUPWA_SEBLOD_GALLERY" />
+
+	            </fieldset>
+
+	            <fieldset name="META">
+
+	                <field name="usemeta"
+	                       type="radio"
+	                       layout="joomla.form.field.radio.switcher"
+	                       default="1"
+	                       label="PLG_JUPWA_SEBLOD_USEMETA"
+	                >
+	                    <option value="0">JNO</option>
+	                    <option value="1">JYES</option>
+	                </field>
+
+	            </fieldset>
+
+	            <fieldset name="OG">
+
+		            <field name="og_type_website"
+		                   type="radio"
+		                   layout="joomla.form.field.radio.switcher"
+		                   default="0"
+		                   label="PLG_JUPWA_USE_OG_TYPE_WEBSITE"
+		            >
+	                    <option value="0">JNO</option>
+	                    <option value="1">JYES</option>
+	                </field>
+
+		            <field name="og_website_menus"
+		                   type="menuitem"
+		                   multiple="true"
+		                   size="15"
+		                   state="1"
+		                   published="1"
+		                   label="PLG_JUPWA_SEBLOD_MENU_ITEM"
+		                   showon="og_type_website:1"
+		            />
+
+	            </fieldset>
+
+	            <fieldset name="SCHEMA_ARTICLE">
+
+		            <field name="schema_article"
+		                   type="menuitem"
+		                   multiple="true"
+		                   size="15"
+		                   state="1"
+		                   published="1"
+		                   label="PLG_JUPWA_SEBLOD_MENU_ITEM"
+		            />
+
+		            <field name="schema_article_person"
+		                   type="text"
+		                   label="PLG_JUPWA_SEBLOD_SCHEMA_ARTICLE_PERSON"
+		            />
+
+	            </fieldset>
+
+	            <fieldset name="SCHEMA_NEWS">
+
+		            <field name="schema_news_article"
+		                   type="menuitem"
+		                   multiple="true"
+		                   size="15"
+		                   state="1"
+		                   published="1"
+		                   label="PLG_JUPWA_SEBLOD_MENU_ITEM"
+		            />
+
+		            <field name="schema_news_article_person"
+		                   type="text"
+		                   label="PLG_JUPWA_SEBLOD_SCHEMA_ARTICLE_PERSON"
+		            />
+
+	            </fieldset>
+
+	            <fieldset name="SCHEMA_ARTICLES_BLOGPOSTING">
+
+		            <field name="schema_blogposting"
+		                   type="menuitem"
+		                   multiple="true"
+		                   size="15"
+		                   state="1"
+		                   published="1"
+		                   label="PLG_JUPWA_SEBLOD_MENU_ITEM"
+		            />
+
+		            <field name="schema_article_blogposting_person"
+		                   type="text"
+		                   label="PLG_JUPWA_SEBLOD_SCHEMA_ARTICLE_PERSON"
+		            />
+
+	            </fieldset>
+
+            </fieldset>
+
+        </fields>
+    </config>
+</extension>

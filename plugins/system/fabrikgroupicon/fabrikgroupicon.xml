@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<extension type="plugin" group="system" method="upgrade">
+    <name>plg_system_fabrikgroupicon</name>
+    <author>Architect</author>
+    <creationDate>March 2026</creationDate>
+    <version>1.0.1</version>
+    <description>Adds FontAwesome Icon selection to Fabrik Groups.</description>
+    <namespace>Joomla\Plugin\System\Fabrikgroupicon</namespace>
+    <files>
+        <filename plugin="fabrikgroupicon">fabrikgroupicon.php</filename>
+        <filename>index.html</filename>
+    </files>
+</extension>

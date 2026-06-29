@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="utf-8"?>
+<extension type="template" client="site" method="upgrade">
+  <name>astroid_template_two_imbris</name>
+  <creationDate>June 2026</creationDate>
+  <author>Super Administrator</author>
+  <authorEmail>rommuel.sam.mamuric@gmail.com</authorEmail>
+  <authorUrl>https://astroidframe.work</authorUrl>
+  <copyright>Copyright (C) 2026 AstroidFrame.work, Inc. All rights reserved.</copyright>
+  <license>GNU General Public License bn 3 or later; see LICENSE.txt</license>
+  <version>1.0.7</version>
+  <description>TPL_ASTROID_XML_DESCRIPTION</description>
+  <scriptfile>script.php</scriptfile>
+  <positions>
+    <position>astroid-header</position>
+    <position>astroid-header-menu</position>
+    <position>astroid-header-mobilemenu</position>
+    <position>top-a</position>
+    <position>top-b</position>
+    <position>main-top</position>
+    <position>main-bottom</position>
+    <position>breadcrumbs</position>
+    <position>sidebar-left</position>
+    <position>sidebar-right</position>
+    <position>banner</position>
+    <position>bottom-a</position>
+    <position>bottom-b</position>
+    <position>footer</position>
+    <position>footer-1</position>
+    <position>footer-2</position>
+    <position>footer-3</position>
+    <position>footer-4</position>
+    <position>offcanvas</position>
+    <position>position-1</position>
+    <position>position-2</position>
+    <position>position-3</position>
+    <position>position-4</position>
+    <position>debug</position>
+    <position>error-403</position>
+    <position>error-404</position>
+  </positions>
+  <config>
+    <fields name="params">
+      <fieldset name="basic" addfieldprefix="Astroid\Field">
+        <field name="astroid" type="astroidmanagerlink"/>
+      </fieldset>
+    </fields>
+  </config>
+  <files>
+    <filename>templateDetails.xml</filename>
+    <folder>html</folder>
+  </files>
+  <media folder="media" destination="templates/site/astroid_template_two_imbris">
+    <folder>css</folder>
+    <folder>js</folder>
+    <folder>images</folder>
+    <folder>scss</folder>
+  </media>
+  <inheritable>0</inheritable>
+  <parent>astroid_template_two</parent>
+</extension>

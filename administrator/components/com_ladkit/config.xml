@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<config>
+
+	<fieldset name="basic" label="JOPTIONS">
+		<field name="hide_submenu" type="list" default="" label="COM_LADKIT_HIDE_SUBMENU"
+            description="COM_LADKIT_HIDE_SUBMENU_DESC" >
+            <option value="0">JNO</option>
+            <option value="1">JYES</option>
+        </field>
+		<field name="compact_mode" type="list" default="" label="COM_LADKIT_COMPACT_MODE" description="COM_LADKIT_COMPACT_MODE_DESC" >
+            <option value="0">JNO</option>
+            <option value="1">JYES</option>
+        </field>
+		<field name="ipinfodb_key" type="text" class="input-xxlarge" default="" label="COM_LADKIT_IP_LOCATION_KEY" description="COM_LADKIT_IP_LOCATION_KEY_DESC" />
+		<field name="google_maps_key" type="text" class="input-xxlarge" default="" label="COM_LADKIT_GOOGLE_MAPS_KEY" />
+		<field name="mapbox_key" type="text" class="input-xxlarge" default="" label="COM_LADKIT_MAPBOX_KEY" />
+	</fieldset>
+    
+</config>

@@ -1,0 +1,36 @@
+{
+    "favicon_root": "favicon.ico",
+    "favicon_favicons": "favicons/favicon.ico",
+    "icons": [
+        "favicons/icon_16.png",
+        "favicons/icon_32.png",
+        "favicons/icon_48.png",
+        "favicons/icon_72.png",
+        "favicons/icon_96.png",
+        "favicons/icon_120.png",
+        "favicons/icon_144.png",
+        "favicons/icon_152.png",
+        "favicons/icon_150.png",
+        "favicons/icon_168.png",
+        "favicons/icon_180.png",
+        "favicons/icon_192.png",
+        "favicons/icon_512.png"
+    ],
+    "appleicons": [
+        "favicons/appleicon_180.png",
+        "favicons/appleicon_192.png"
+    ],
+    "manifest_icons": [
+        "favicons/micon_180.png",
+        "favicons/maskable_180.png",
+        "favicons/micon_192.png",
+        "favicons/maskable_192.png",
+        "favicons/micon_512.png",
+        "favicons/maskable_512.png"
+    ],
+    "splash_icons": "favicons/sicon_512.png",
+    "shortcuts": [
+        "favicons/shortcut_.png"
+    ],
+    "article_logo": "favicons/logo_600x60.png"
+}

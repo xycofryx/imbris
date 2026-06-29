@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<extension type="plugin" group="fabrik_element" method="upgrade">
+    <name>plg_fabrik_element_kmzexport</name>
+    <creationDate>May 2026</creationDate>
+    <author>Your Name</author>
+    <authorEmail>your@email.com</authorEmail>
+    <authorUrl>http://yourwebsite.com</authorUrl>
+    <copyright>Copyright (C) 2026</copyright>
+    <license>GNU/GPL</license>
+    <version>1.3.2</version>
+    <description>Fabrik element that compiles GeoJSON, attributes, and attachments into a downloadable KMZ file.</description>
+
+    <files>
+        <filename plugin="kmzexport">kmzexport.php</filename>
+        <folder>fields</folder>
+    </files>
+
+    <config>
+        <fields name="params" addfieldpath="plugins/fabrik_element/kmzexport/fields">
+            <fieldset name="settings" label="KMZ Export Settings">
+                
+                <field name="source_vector" type="kmzfields" multiple="false" class="form-select"
+                       label="Source Vector Field" 
+                       description="Select the element containing the GeoJSON/Vector data." />
+                
+                <field name="title_element" type="kmzfields" multiple="false" class="form-select"
+                       label="Title Element" 
+                       description="Select the field used to name the KMZ file and main Placemark." />
+
+                <field name="attribute_elements" type="kmzfields" multiple="true" default_all="true" class="form-select" size="8"
+                       label="Attribute Fields (Multiselect)" 
+                       description="Select fields to embed as GIS attributes. Automatically selects all fields for new elements." />
+                
+                <field name="attachment_elements" type="kmzfields" multiple="true" default_all="false" class="form-select" size="8"
+                       label="Attachment Fields (Multiselect)" 
+                       description="Select fileupload fields to package files inside the KMZ." />
+
+                <field name="repo_path" type="text" default="files/kmz" class="form-control"
+                       label="Repository Path" 
+                       description="Relative path from Joomla root where the KMZ files will be saved." />
+                       
+            </fieldset>
+        </fields>
+    </config>
+</extension>

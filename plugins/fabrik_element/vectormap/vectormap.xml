@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<extension group="fabrik_element" method="upgrade" type="plugin" version="5.0">
+  <name>plg_fabrik_element_vectormap</name>
+  <author>Sam Mamuric</author>
+  <creationDate>2024-05-20</creationDate>
+  <copyright>Copyright (C) 2024 - All rights reserved.</copyright>
+  <license>GNU General Public License version 3 or later</license>
+  <version>1.0.0</version>
+  <namespace path="src">Fabrik\Plugin\Element\VectorMap</namespace>
+  <files>
+    <filename plugin="vectormap">vectormap.php</filename>
+    <filename>vectormap.js</filename>
+    <filename>vectormap-min.js</filename>
+    <filename>index.html</filename>
+    <folder>forms</folder>
+    <folder>images</folder>
+    <folder>language</folder>
+    <folder>layouts</folder>
+  </files>
+</extension>

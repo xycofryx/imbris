@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<extension type="plugin" group="fabrik_element" method="upgrade" version="4">
+    <name>plg_fabrik_element_advancedmap</name>
+    <author>Fabrik Architect</author>
+    <creationDate>March 2026</creationDate>
+    <version>1.0.0</version>
+    <description>Advanced Google Map with Polygons, Polylines, GeoJSON, and GPS Tracking.</description>
+    
+    <files>
+        <filename plugin="advancedmap">advancedmap.php</filename>
+        <filename>advancedmap.js</filename>
+        <folder>forms</folder>
+    </files>
+</extension>

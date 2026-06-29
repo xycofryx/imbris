@@ -1,0 +1,30 @@
+# =========================================================================
+# Your Specific Requested Folders
+# =========================================================================
+
+# Ignore the Akeeba Backup storage folder (prevents giant backup files in Git)
+administrator/components/com_akeebabackup/backup/
+
+# Ignore the global files directory
+files/
+
+# =========================================================================
+# Recommended Joomla 5 Standard Ignores
+# =========================================================================
+
+# Ignore core configuration (contains database passwords)
+configuration.php
+
+# Ignore temporary and log directories
+cache/
+administrator/cache/
+logs/
+tmp/
+
+# Ignore user upload directories (keep Git light; back these up separately)
+images/banners/
+images/sampledata/
+
+# Ignore system/OS clutter
+.DS_Store
+Thumbs.db

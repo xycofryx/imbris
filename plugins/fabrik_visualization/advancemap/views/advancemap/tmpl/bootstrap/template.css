@@ -1,0 +1,178 @@
+.fabrikGoogleMap tr td {
+	display:table-cell;
+}
+
+div.fabrik_calendar_sidebar {
+	overflow:auto;
+	white-space:nowrap;
+	margin-right: 5px;
+	border: 1px solid rgb(60%, 70.2%, 80%);
+	padding:5px;
+}
+
+.fabrik_calendar_sidebar ul {
+	list-style:none !important;
+}
+
+.fabrik_calendar_sidebar li {
+	padding: 0;
+	margin: 0;
+	background:none !important;
+}
+
+/* Elegant In-Map Filter Overrides */
+.fabrikAdvancedMapFilterBox {
+    border-radius: 6px !important;
+    box-shadow: 0 8px 30px rgba(0,0,0,0.2) !important;
+    background-color: rgba(255, 255, 255, 0.98) !important;
+    backdrop-filter: blur(10px);
+    padding: 10px;
+    width: 1000px;
+    max-width: 95vw;
+    border: 1px solid #ddd;
+}
+.fabrikAdvancedMapFilterBox .fabrik-filter-element input,
+.fabrikAdvancedMapFilterBox .fabrik-filter-element select {
+	width: 100%;
+	padding: 0.375rem 0.75rem;
+	font-size: 0.875rem;
+	border-radius: 0.375rem;
+	border: 1px solid #ced4da;
+}
+.fabrikAdvancedMapFilterBox .card-header {
+	border-bottom: 1px solid rgba(0,0,0,0.08) !important;
+    padding-bottom: 10px;
+    margin-bottom: 10px;
+}
+.fabrikAdvancedMapFilterBox .card-body {
+    max-height: 65vh;
+    overflow-y: auto;
+    overflow-x: hidden;
+}
+
+/* Map Hamburger Button - GMaps Standard Styling */
+.fabrik-map-burger-btn {
+    background-color: #fff;
+    border: 0;
+    border-radius: 2px;
+    box-shadow: 0 1px 4px rgba(0,0,0,0.3);
+    cursor: pointer;
+    width: 40px;
+    height: 40px;
+    text-align: center;
+    line-height: 40px;
+    transition: background-color 0.2s ease;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.fabrik-map-burger-btn:hover {
+    background-color: #f8f9fa;
+}
+
+
+/* -------------------------------------
+ * Elegant Custom Webkit Scrollbars 
+ * -------------------------------------*/
+.custom-scroll::-webkit-scrollbar {
+    width: 6px;  
+    height: 6px; 
+}
+.custom-scroll::-webkit-scrollbar-track {
+    background: transparent;
+}
+.custom-scroll::-webkit-scrollbar-thumb {
+    background: rgba(108, 117, 125, 0.3);
+    border-radius: 10px;
+}
+.custom-scroll::-webkit-scrollbar-thumb:hover {
+    background: rgba(108, 117, 125, 0.6);
+}
+
+/* Force Google Maps to hide default bubble scrollbar completely */
+.gm-style-iw-d {
+    overflow: hidden !important; 
+}
+
+/* -------------------------------------
+ * Bubble Alignment & Close Button UX
+ * -------------------------------------*/
+
+/* Google Maps InfoWindow Core Overrides */
+.gm-style .gm-style-iw-c {
+    padding: 0 !important; /* Managed completely by internal container */
+    border-radius: 12px !important;
+}
+
+/* Base Wrapper for Padding */
+.fabrik-map-bubble {
+    padding: 16px 20px; /* 16px top padding exactly matches the 16px button top pos */
+    max-width: 100%;
+    word-wrap: break-word;
+    box-sizing: border-box;
+}
+
+/* Target the Close Button Container strictly */
+.gm-style .gm-style-iw-c > button.gm-ui-hover-effect {
+    top: 16px !important; 
+    right: 16px !important;
+    background: #f1f3f5 !important;
+    border-radius: 50% !important;
+    opacity: 1 !important;
+    width: 32px !important;
+    height: 32px !important;
+    display: flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+    padding: 0 !important;
+    margin: 0 !important;
+    z-index: 10000 !important;
+    box-shadow: 0 1px 3px rgba(0,0,0,0.1);
+}
+.custom-close-btn {
+    transition: background-color 0.2s ease, transform 0.2s ease !important;
+}
+.custom-close-btn:hover {
+    background-color: #e2e6ea !important;
+    transform: scale(1.05);
+}
+
+/* DESTRUCTIVELY HIDE Google's native icon to prevent their weird sprite masking off-center bug */
+.gm-style .gm-style-iw-c > button.gm-ui-hover-effect > span,
+.gm-style .gm-style-iw-c > button.gm-ui-hover-effect > img,
+.gm-style .gm-style-iw-c > button.gm-ui-hover-effect > svg {
+    display: none !important;
+}
+
+/* INJECT our own perfectly centered 'X' */
+.gm-style .gm-style-iw-c > button.gm-ui-hover-effect::after {
+    content: "\00d7" !important; /* HTML multiplication sign = perfect X */
+    font-family: Arial, sans-serif !important;
+    font-size: 24px !important;
+    color: #495057 !important;
+    line-height: 1 !important;
+    display: flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+    width: 100% !important;
+    height: 100% !important;
+    margin-top: -2px !important; /* Optical adjustment for vertical center */
+}
+
+
+/* Scrolling Content Wrapper */
+.fabrik-map-bubble-content {
+    max-height: 60vh;
+    overflow-y: auto;
+    overflow-x: hidden;
+    padding-right: 8px; /* Leave breathing room for our elegant scrollbar */
+}
+
+/* Fallback Bounce Animation for AdvancedMarkerElement */
+@keyframes fabrikMarkerBounce {
+    0%, 100% { transform: translateY(0); }
+    50% { transform: translateY(-10px); }
+}
+.fabrik-marker-bounce {
+    animation: fabrikMarkerBounce 0.5s ease infinite;
+}

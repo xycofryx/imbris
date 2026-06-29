@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="utf-8"?>
+<extension type="component" version="3.7" method="upgrade">
+    <name>LADkit</name>
+    <creationDate>November 2025</creationDate>
+    <author>Les Arbres Design, Martin Brampton</author>
+    <copyright>Les Arbres Design, Martin Brampton 2009-2025</copyright>
+    <license>GNU/GPL</license>
+    <authorEmail>martin@remository.com</authorEmail>
+    <authorUrl>https://remository.com</authorUrl>
+    <version>4.20</version>
+    <description>Kit of various useful Joomla tools</description>
+
+    <scriptfile>install.php</scriptfile>
+
+    <files folder="site">
+        <filename>ladkit.php</filename>
+        <filename>controller.php</filename>
+        <filename>inc.php</filename>
+        <filename>index.html</filename>
+        <folder>views</folder>
+    </files>
+  
+    <administration>
+        <menu>LADkit</menu>
+        <submenu>
+            <menu task="display" view="info"    >COM_LADKIT_SYSTEM_INFO</menu>
+            <menu task="display" view="diradmin">COM_LADKIT_FILE_MANAGER</menu>
+            <menu task="display" view="dbadmin" >COM_LADKIT_DB_MANAGER</menu>
+            <menu task="display" view="icons"   >COM_LADKIT_ICON_CLASSES</menu>
+            <menu task="display" view="jsmin"   >COM_LADKIT_JS_MIN</menu>
+            <menu task="display" view="regex"   >COM_LADKIT_REGEXES</menu>
+            <menu task="display" view="time"    >COM_LADKIT_TIME_FUNCTIONS</menu>
+            <menu task="display" view="url"     >COM_LADKIT_URL_FUNCTIONS</menu>
+            <menu task="display" view="iploc"   >COM_LADKIT_IP_LOCATION</menu>
+            <menu task="display" view="eval"    >COM_LADKIT_EVAL_PHP</menu>
+            <menu task="display" view="flock"   >COM_LADKIT_FLOCK_FUNCTIONS</menu>
+            <menu task="display" view="site"    >COM_LADKIT_SITE_VIEW</menu>
+            <menu task="display" view="jform"   >COM_LADKIT_JFORM</menu>
+            <menu task="display" view="about"   >COM_LADKIT_ABOUT</menu>
+        </submenu>
+
+        <files folder="admin">
+            <filename>ladkit.php</filename>
+            <filename>controller.php</filename>
+            <filename>config.xml</filename>
+            <filename>index.html</filename>
+            <folder>assets</folder>
+            <folder>fields</folder>
+            <folder>helpers</folder>
+            <folder>views</folder>
+            <folder>language</folder>
+        </files>
+	
+    </administration>
+    
+    <updateservers>
+        <server type="extension" priority="2" name="Remository Updates"><![CDATA[https://remository.com/remository/updatexml/ladkit]]></server>
+    </updateservers>
+    <changelogurl><![CDATA[https://remository.com/remository/changelog/ladkit]]></changelogurl>
+</extension>

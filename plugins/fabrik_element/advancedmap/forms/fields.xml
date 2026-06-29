@@ -1,0 +1,87 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<form>
+    <fields addfieldpath="/administrator/components/com_fabrik/models/fields" name="params">
+        
+        <fieldset label="Advanced Map" name="plg-element-advancedmap">
+            <field name="map_default_lat" type="text" default="14.6333" label="Default Latitude" />
+            <field name="map_default_lon" type="text" default="121.0333" label="Default Longitude" />
+            <field name="map_default_zoom" type="number" default="13" label="Default Zoom" />
+            <field name="map_type" type="list" default="hybrid" label="Map Type">
+                <option value="roadmap">Roadmap</option>
+                <option value="satellite">Satellite</option>
+                <option value="hybrid">Hybrid</option>
+                <option value="terrain">Terrain</option>
+            </field>
+            
+            <field name="vector_color" type="color" default="#0d6efd" label="Vector/Marker Color" description="Select the hex color for your markers, lines, and polygons." />
+            
+            <field name="enable_point" type="radio" layout="joomla.form.field.radio.switcher" default="1" label="Enable Point Tool">
+                <option value="1">JYES</option>
+                <option value="0">JNO</option>
+            </field>
+            <field name="enable_polyline" type="radio" layout="joomla.form.field.radio.switcher" default="1" label="Enable Polyline Tool">
+                <option value="1">JYES</option>
+                <option value="0">JNO</option>
+            </field>
+            <field name="enable_polygon" type="radio" layout="joomla.form.field.radio.switcher" default="1" label="Enable Polygon Tool">
+                <option value="1">JYES</option>
+                <option value="0">JNO</option>
+            </field>
+            <field name="enable_shapes" type="radio" layout="joomla.form.field.radio.switcher" default="1" label="Enable Shapes Tool">
+                <option value="1">JYES</option>
+                <option value="0">JNO</option>
+            </field>
+            <field name="enable_tracking" type="radio" layout="joomla.form.field.radio.switcher" default="1" label="Enable GPS Tracking">
+                <option value="1">JYES</option>
+                <option value="0">JNO</option>
+            </field>
+            
+            <field name="speed_limit_kmh" type="text" default="30" label="Tamper Speed Limit (km/h)" />
+            <field name="gps_accuracy_limit" type="number" default="25" label="GPS Accuracy Limit (meters)" description="Ignore GPS points with an accuracy radius worse than this value." />
+        </fieldset>
+
+        <fieldset label="Data Storage" name="plg-element-advancedmap-storage">
+            <field name="store_area_element" type="listfields" label="Store Area To" description="Select the element to automatically store the calculated area (sqm)." />
+            <field name="store_length_element" type="listfields" label="Store Length To" description="Select the element to automatically store the calculated length (m)." />
+            <field name="store_logs_element" type="listfields" label="Store Logs To" description="Select a Textarea element to automatically store GPS, Sonar, and Intersection logs." />
+        </fieldset>
+
+        <fieldset label="Geocoding" name="plg-element-googlemap-geocoding">
+            <field name="fb_gm_geocode" type="list" default="0" label="Enable Geocode" >
+                <option value="0">JNO</option>
+                <option value="1">JYES</option>
+                <option value="2">Use Elements</option>
+            </field>
+            <field name="fb_gm_geocode_addr1" type="listfields" label="Address 1" />
+            <field name="fb_gm_geocode_city" type="listfields" label="City" />
+            <field name="fb_gm_geocode_state" type="listfields" label="State/Region" />
+            <field name="fb_gm_geocode_zip" type="listfields" label="ZIP/Postal Code" />
+            <field name="fb_gm_geocode_country" type="listfields" label="Country" />
+            <field name="fb_gm_reverse_geocode" type="radio" default="0" layout="joomla.form.field.radio.switcher" label="Reverse Geocode">
+                <option value="0">JNO</option>
+                <option value="1">JYES</option>
+            </field>
+        </fieldset>
+
+        <fieldset label="Radius Widget" name="plg-element-googlemap-radius">
+            <field name="fb_gm_radius" type="radio" default="0" layout="joomla.form.field.radio.switcher" label="Radius Widget">
+                <option value="0">JNO</option>
+                <option value="1">JYES</option>
+            </field>
+            <field name="fb_gm_radius_unit" type="list" default="k" label="Unit">
+                <option value="m">Miles</option>
+                <option value="k">Kilometers</option>
+            </field>
+            <field name="fb_gm_radius_write_element" type="listfields" label="Write Radius To" />
+            <field name="fb_gm_radius_read_element" type="listfields" label="Read radius From" />
+        </fieldset>
+
+        <fieldset label="Overlays" name="overlay_settings">
+            <field name="fb_gm_use_overlays" default="0" type="radio" layout="joomla.form.field.radio.switcher" label="Use overlays">
+                <option value="0">JNO</option>
+                <option value="1">JYES</option>
+            </field>
+            <field name="fb_gm_overlay_urls" type="textarea" rows="5" cols="50" label="Overlay URLs (KML/KMZ)" description="Enter URLs to KML or KMZ files. Put ONE URL PER LINE." />
+        </fieldset>
+    </fields>
+</form>

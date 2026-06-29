@@ -1,0 +1,77 @@
+{
+    "name": "Integrated Manila Bay Rehabilitation Information System",
+    "short_name": "IMBRIS",
+    "start_url": "/",
+    "id": "",
+    "display": "standalone",
+    "display_override": [
+        "standalone"
+    ],
+    "description": "The Integrated Manila Bay Rehabilitation Information System (IMBRIS) is a centralized, data-driven platform used by the DENR  to track rehabilitation progress, manage spatial data, and improve frontline regulation. It supports the mandate to restore Manila Bay\u2019s water quality",
+    "lang": "en",
+    "dir": "auto",
+    "scope": "",
+    "orientation": "any",
+    "icons": [
+        {
+            "src": "https://imbris.denrncrsys.online/favicons/micon_180.png?v=1782703729",
+            "sizes": "180x180",
+            "type": "image/png",
+            "purpose": "any"
+        },
+        {
+            "src": "https://imbris.denrncrsys.online/favicons/maskable_180.png?v=1782703729",
+            "sizes": "180x180",
+            "type": "image/png",
+            "purpose": "maskable"
+        },
+        {
+            "src": "https://imbris.denrncrsys.online/favicons/micon_192.png?v=1782703730",
+            "sizes": "192x192",
+            "type": "image/png",
+            "purpose": "any"
+        },
+        {
+            "src": "https://imbris.denrncrsys.online/favicons/maskable_192.png?v=1782703730",
+            "sizes": "192x192",
+            "type": "image/png",
+            "purpose": "maskable"
+        },
+        {
+            "src": "https://imbris.denrncrsys.online/favicons/micon_512.png?v=1782703730",
+            "sizes": "512x512",
+            "type": "image/png",
+            "purpose": "any"
+        },
+        {
+            "src": "https://imbris.denrncrsys.online/favicons/maskable_512.png?v=1782703730",
+            "sizes": "512x512",
+            "type": "image/png",
+            "purpose": "maskable"
+        }
+    ],
+    "categories": [
+        "government"
+    ],
+    "theme_color": "#198754",
+    "background_color": "#ffffff",
+    "screenshots": [
+        {
+            "src": "https://imbris.denrncrsys.online/images/mbscmo-dd01a119.png",
+            "sizes": "1129x484",
+            "type": "image/png",
+            "form_factor": "wide"
+        }
+    ],
+    "prefer_related_applications": true,
+    "related_applications": [],
+    "handle_links": "auto",
+    "launch_handler": {
+        "client_mode": [
+            "auto"
+        ]
+    },
+    "edge_side_panel": {
+        "preferred_width": 600
+    }
+}

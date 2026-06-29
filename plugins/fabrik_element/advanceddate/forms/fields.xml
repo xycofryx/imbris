@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<form>
+	<fields addfieldpath="/administrator/components/com_fabrik/models/fields" name="params">
+		<fieldset name="plg-element-advanceddate-options" label="Formatting &amp; Time">
+			<field name="bootstrap_class" type="bootstrapfieldclass" default="col-sm-12" label="Bootstrap Class" />
+			
+			<field name="advanceddate_showtime" type="radio" default="0" class="btn-group" layout="joomla.form.field.radio.switcher" label="Show Time Selector">
+				<option value="0">JNO</option>
+				<option value="1">JYES</option>
+			</field>
+
+			<field name="advanceddate_time_24" type="radio" default="1" class="btn-group" layout="joomla.form.field.radio.switcher" label="24 Hour Format">
+				<option value="0">JNO</option>
+				<option value="1">JYES</option>
+			</field>
+			
+			<field name="advanceddate_show_seconds" type="radio" default="0" class="btn-group" layout="joomla.form.field.radio.switcher" label="Show Seconds">
+				<option value="0">JNO</option>
+				<option value="1">JYES</option>
+			</field>
+		</fieldset>
+
+		<fieldset label="Date Formats" name="plg-element-advanceddate-extra">
+			<field name="advanceddate_store_as_local" type="list" default="0" class="col-sm-4" label="Store Date As">
+				<option value="0">UTC (GMT)</option>
+				<option value="1">Local Time (Server TZ)</option>
+			</field>
+
+			<field name="advanceddate_table_format" type="text" default="Y-m-d" class="col-sm-2" label="List Format (PHP Date)" description="E.g., Y-m-d" />
+			<field name="advanceddate_form_format" type="text" default="Y-m-d" class="col-sm-2" label="Form Format (PHP Date)" description="E.g., Y-m-d" />
+
+			<field name="advanceddate_defaulttotoday" type="radio" default="0" class="btn-group" layout="joomla.form.field.radio.switcher" label="Default to Today">
+				<option value="0">JNO</option>
+				<option value="1">JYES</option>
+			</field>
+
+			<field name="advanceddate_alwaystoday" type="radio" default="0" class="btn-group" layout="joomla.form.field.radio.switcher" label="Always Today (Auto-Update)">
+				<option value="0">JNO</option>
+				<option value="1">JYES</option>
+			</field>
+
+			<field name="advanceddate_allow_typing_in_field" type="radio" default="1" class="btn-group" layout="joomla.form.field.radio.switcher" label="Allow Keyboard Typing">
+				<option value="0">JNO</option>
+				<option value="1">JYES</option>
+			</field>
+		</fieldset>
+
+		<fieldset label="Advanced Rules" name="plg-element-advanceddate-advanced">
+			<field name="advanceddate_allow_php_func" type="fabrikeditor" mode="php" cols="60" rows="6" label="PHP Allowed Dates Array" description="Return an array of specific dates (Y-m-d) that the user is allowed to select. Leave blank to allow all dates." />
+			<field name="advanceddate_min_date" type="text" default="" label="Min Date" description="E.g., 'today', '2025-01-01', or blank" />
+			<field name="advanceddate_max_date" type="text" default="" label="Max Date" description="E.g., 'today', '2026-12-31', or blank" />
+		</fieldset>
+	</fields>
+</form>

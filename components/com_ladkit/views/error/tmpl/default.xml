@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<metadata>
+<layout title="COM_LADKIT_VIEW_ERROR">
+	<message>COM_LADKIT_VIEW_ERROR_DESC</message>
+</layout>
+
+<state>
+	<name>COM_LADKIT_VIEW_ERROR</name>
+	<description>COM_LADKIT_VIEW_ERROR_DESC</description>
+	
+</state>
+</metadata>

@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<extension type="package" method="upgrade">
+  <packagename>cachecleaner</packagename>
+  <name>PKG_CACHECLEANER</name>
+  <version>9.7.6</version>
+  <creationDate>May 2026</creationDate>
+  <author>Regular Labs (Peter van Westen)</author>
+  <authorEmail>info@regularlabs.com</authorEmail>
+  <authorUrl>https://regularlabs.com</authorUrl>
+  <copyright>Copyright © 2026 Regular Labs - All Rights Reserved</copyright>
+  <license>GNU General Public License version 2 or later</license>
+  <scriptfile>script.install.php</scriptfile>
+  <blockChildUninstall>true</blockChildUninstall>
+  <files folder="packages">
+    <file id="mod_cachecleaner" type="module" position="status" client="administrator" required="true">mod_cachecleaner</file>
+    <file id="cachecleaner" type="plugin" group="system" required="true">plg_system_cachecleaner</file>
+    <file id="cachecleaner" type="plugin" group="console" required="true">plg_console_cachecleaner</file>
+  </files>
+  <languages folder="language">
+    <language tag="en-GB">en-GB/en-GB.pkg_cachecleaner.sys.ini</language>
+  </languages>
+  <updateservers>
+    <server type="extension" priority="1" name="Cache Cleaner">https://download.regularlabs.com/updates.xml?e=cachecleaner&amp;type=.xml</server>
+  </updateservers>
+</extension>
