@@ -1,76 +1,96 @@
-Joomla! CMS™
+# Integrated Manila Bay Rehabilitation Information System (IMBRIS)
 
-1- Overview
-	* This is a Joomla! 5.x installation/upgrade package.
-	* Joomla! Official site: https://www.joomla.org
-	* Joomla! 5.4 version history - https://docs.joomla.org/Special:MyLanguage/Joomla_5.4_version_history
-	* Detailed changes in the Changelog: https://github.com/joomla/joomla-cms/commits/5.4-dev
+## Overview
+The **Integrated Manila Bay Rehabilitation Information System (IMBRIS)** is a centralized platform designed to monitor, consolidate, and analyze data related to the ongoing operational and rehabilitation efforts for Manila Bay[cite: 1]. 
 
-2- What is Joomla?
-	* Joomla! is a Content Management System (CMS) which enables you to build websites and powerful online applications.
-	* It's a free and Open Source software, distributed under the GNU General Public License version 2 or later.
-	* This is a simple and powerful web server application and it requires a server with PHP and either MySQL, MariaDB or PostgreSQL to run.
-	You can find full technical requirements here: https://downloads.joomla.org/technical-requirements.
+By integrating multi-agency data, spatial tracking, and environmental metrics, the system serves as a decision-support tool to track compliance, water quality improvements, and infrastructure interventions across the Manila Bay watershed area[cite: 1].
 
-3- Is Joomla! for you?
-	* Joomla! is the right solution for most content web projects: https://docs.joomla.org/Special:MyLanguage/Portal:Learn_More
-	* See Joomla's core features - https://www.joomla.org/core-features.html
-	* Try out our free hosting service: https://launch.joomla.org
+---
 
-4- How to find a Joomla! translation?
-	* Repository of accredited language packs: https://downloads.joomla.org/language-packs
-	* You can also add languages directly to your website via your Joomla! administration panel: https://docs.joomla.org/Special:MyLanguage/J5.x:Setup_a_Multilingual_Site/Installing_New_Language
-	* Learn how to setup a Multilingual Joomla! Site: https://docs.joomla.org/Special:MyLanguage/J5.x:Setup_a_Multilingual_Site
+## Key Features
 
-5- Learn Joomla!
-	* Read Getting Started with Joomla to find out the basics: https://docs.joomla.org/Special:MyLanguage/J5.x:Getting_Started_with_Joomla!
-	* Before installing, read the beginners guide: https://docs.joomla.org/Special:MyLanguage/Portal:Beginners
+* **Multi-Agency Data Integration:** Consolidates reports and compliance metrics from various government clusters and local government units (LGUs)[cite: 1].
+* **Environmental Metrics Tracking:** Monitors water quality indicators, coliform levels, solid waste collection data, and liquid waste management metrics over time[cite: 1].
+* **Asset & Intervention Mapping:** Tracks physical assets, geo-tagged rehabilitation activities, and cleanup sites[cite: 1].
+* **Analytics Dashboard:** Generates high-level statistical summaries and trends to aid policy formulation and executive reporting[cite: 1].
+* **Document & Report Automation:** Streamlines the submission, validation, and archival of statutory operational reports[cite: 1].
 
-6- What are the benefits of Joomla?
-	* The functionality of a Joomla! website can be extended by installing extensions that you can create (or download) to suit your needs.
-	* There are many ready-made extensions that you can download and install.
-	* Check out the Joomla! Extensions Directory (JED): https://extensions.joomla.org
+---
 
-7- Is it easy to change the layout display?
-	* The layout is controlled by templates that you can edit.
-	* There are a lot of ready-made professional templates that you can download.
-	* Check out the template management information: https://docs.joomla.org/Special:MyLanguage/Portal:Template_Management
+## Tech Stack
 
-8- Ready to install Joomla?
-	* Check the minimum requirements here: https://downloads.joomla.org/technical-requirements
-	* How do you install Joomla - https://docs.joomla.org/Special:MyLanguage/J5.x:Installing_Joomla
-	* You could start your Joomla! experience building your site on a local test server.
-	When ready it can be moved to an online hosting account of your choice.
-	See the tutorial: https://docs.joomla.org/Special:MyLanguage/Installing_Joomla_locally
+The system is built using a modern, scalable architecture tailored for robust data modeling and content management[cite: 1]:
 
-9- Updates are free!
-	* Always use the latest version: https://downloads.joomla.org/latest
+* **Backend Framework:** Django (Python) / Custom MVC Architecture[cite: 1]
+* **Content Management System:** Joomla 5[cite: 1]
+* **Data App Builder / Forms Engine:** Fabrik 4[cite: 1]
+* **Frontend UI:** Vanilla JavaScript / jQuery / CSS3 Custom Overrides[cite: 1]
+* **Database:** PostgreSQL / MySQL with spatial extensions[cite: 1]
 
-10- Where can you get support and help?
-	* The Joomla! Documentation: https://docs.joomla.org/Special:MyLanguage/Main_Page
-	* FAQ Frequently Asked Questions: https://docs.joomla.org/Special:MyLanguage/Category:FAQ
-	* Find the information you need: https://docs.joomla.org/Special:MyLanguage/Start_here
-	* Find help and other users: https://www.joomla.org/about-joomla/create-and-share.html
-	* Post questions at our forums: https://forum.joomla.org
-	* Joomla! Resources Directory (JRD): https://community.joomla.org/service-providers-directory/
+---
 
-11- Do you already have a Joomla! site that's not built with Joomla! 5.x ?
-	* What's new in Joomla! 5.x: https://www.joomla.org/5
-	* What are the main differences between 4.x and 5.x? https://docs.joomla.org/Special:MyLanguage/What_are_the_major_differences_between_Joomla!_4.x_and_5.x
-	* How to migrate from 4.x to 5.x? Tutorial: https://docs.joomla.org/Special:MyLanguage/Joomla_4.x_to_5.x_Step_by_Step_Migration
-	* How to migrate from 3.x to 4.x? Tutorial: https://docs.joomla.org/Special:MyLanguage/Joomla_3.x_to_4.x_Step_by_Step_Migration
-	* How to migrate from 2.5.x to 3.x? Tutorial: https://docs.joomla.org/Special:MyLanguage/Joomla_2.5_to_3.x_Step_by_Step_Migration
-	* How to migrate from 1.5.x to 3.x? Tutorial: https://docs.joomla.org/Special:MyLanguage/Joomla_1.5_to_3.x_Step_by_Step_Migration
+## Installation & Setup
 
-12- Do you want to improve Joomla?
-	* Where to request a feature? https://issues.joomla.org
-	* How do you report a bug? https://docs.joomla.org/Special:MyLanguage/Filing_bugs_and_issues
-	* How to submit code to the Joomla CMS using a Pull Request? https://manual.joomla.org/docs/get-started/git/
-	* Get Involved: Joomla! is a community developed software. Join the community at https://volunteers.joomla.org
-	* Documentation for Developers: https://manual.joomla.org/
-	* Documentation for Web designers: https://docs.joomla.org/Special:MyLanguage/Web_designers
+### Prerequisites
+* Python 3.10+ (for Django-based services)[cite: 1]
+* PHP 8.1+ & Apache/Nginx (for the Joomla 5 / Fabrik 4 core portal)[cite: 1]
+* Database management system (PostgreSQL or MySQL)[cite: 1]
+* Git[cite: 1]
 
-Copyright:
-	* (C) 2005 Open Source Matters, Inc. <https://www.joomla.org>
-	* Distributed under the GNU General Public License version 2 or later
-	* See License details at https://docs.joomla.org/Special:MyLanguage/Joomla_Licenses
+### Repository Setup
+1. Clone the repository:
+   ```bash
+   git clone [https://github.com/your-organization/imbris.git](https://github.com/your-organization/imbris.git)
+   cd imbris
+   ```[cite: 1]
+
+2. **For the Core Portal Component (Joomla/Fabrik):**
+   * Move the project files to your web server root directory[cite: 1].
+   * Import the database schema provided in `/database/imbris_core_schema.sql`[cite: 1].
+   * Configure your `configuration.php` with appropriate environment variables and database credentials[cite: 1].
+
+3. **For the Data Processing Backend (Django API):**
+   ```bash
+   cd backend
+   python -m venv venv
+   source venv/bin/activate  # On Windows use `venv\Scripts\activate`
+   pip install -r requirements.txt
+   python manage.py migrate
+   python manage.py runserver
+   ```[cite: 1]
+
+---
+
+## Database Architecture & Migrations
+
+If modifying tables or database structures within the application modules, ensure you follow standard schema protocols[cite: 1]:
+
+* **Joomla/Fabrik:** Schema adjustments should be built out via Fabrik lists directly to ensure automatic mapping of elements to underlying database tables[cite: 1].
+* **Django Components:** Always generate and inspect migrations before running them against production data[cite: 1]:
+  ```bash
+  python manage.py makemigrations
+  python manage.py migrate
+  ```[cite: 1]
+
+---
+
+## Project Structure
+
+```text
+├── backend/               # Django-based API & data processing service
+│   ├── core/              # System settings & configuration
+│   └── modules/           # Analytics, data migration, and reporting logic
+├── web-portal/            # Joomla 5 & Fabrik 4 application directories
+│   ├── components/        # Custom web components
+│   ├── media/             # System media, icons, and spatial layers
+│   └── templates/         # UI templates with custom CSS overrides
+├── database/              # SQL initialization scripts and lookup tables
+├── docs/                  # System user manual and API documentation
+└── README.md
+```[cite: 1]
+
+---
+
+## License
+
+This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details[cite: 1].
